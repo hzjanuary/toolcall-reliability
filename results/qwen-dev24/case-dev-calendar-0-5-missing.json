@@ -1,0 +1,10 @@
+{
+  "case_hash": "a33f29e24e43878fe67cea982a94d5b3c1475c0dc478e3c9fc046f9cc236a183",
+  "case_id": "dev-calendar-0-5-missing",
+  "input_tokens": 349,
+  "latency_seconds": 1.4934384199999613,
+  "output_tokens": 28,
+  "peak_allocated_bytes": 8136910336,
+  "response": "{\"tool\":\"calendar_list\",\"arguments\":{\"calendar_id\":\"CA-720\",\"days\":30,\"include_details\":true}}",
+  "run_hash": "9261cdab35ecc6a21736f46337867e5cd3796cae2b0ea41003598f79e18f9581"
+}

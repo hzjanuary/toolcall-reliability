@@ -1,0 +1,164 @@
+{
+  "config": {
+    "accelerate": "1.11.0",
+    "cuda": "13.0",
+    "generation": "greedy, no tools, JSON text only; no correction or retry",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208,
+    "manifest": {
+      "dataset": "toolcall-synthetic-v1",
+      "seed": 20261225,
+      "sha256": "897e39c8281593344081ba54893105640da7afdaefd822dd63dcb04ed2b7ae3d",
+      "splits": {
+        "dev": {
+          "families": [
+            "calendar",
+            "geometry",
+            "weather"
+          ],
+          "size": 192
+        },
+        "test": {
+          "families": [
+            "astronomy",
+            "audio",
+            "inventory",
+            "sports",
+            "transit"
+          ],
+          "size": 320
+        },
+        "train": {
+          "families": [
+            "catalog",
+            "documents",
+            "library",
+            "metrics"
+          ],
+          "size": 256
+        }
+      }
+    },
+    "max_new_tokens": 160,
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "precision": "fp16",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "seed": 20261225,
+    "selection_sha256": "c6ff6ef30ca4ced9642c5e8f199df47e7c98eb7f9b5765b685c477bf15371fa1",
+    "source_sha256": "447b6dd17c51162c5c1515242fc61ac22d099c82cfb44c4377e841b9df409458",
+    "split": "dev",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.3"
+  },
+  "generation_latency_median_seconds": 1.4923905735000176,
+  "generation_latency_p95_seconds": 2.007479607999926,
+  "latency_scope": "generation only incl. synchronized CUDA; first call may be cold; excludes tokenization and download",
+  "metrics": {
+    "by_family": {
+      "calendar": {
+        "call_schema_valid_rate": 1.0,
+        "exact_accuracy": 0.7142857142857143,
+        "exact_on_abstain_cases": 0.6,
+        "exact_on_required_calls": 1.0,
+        "false_call_rate_on_abstain_cases": 0.4,
+        "missed_call_rate_on_required_calls": 0.0,
+        "n": 7,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 1.0,
+        "tool_accuracy_on_required_calls": 1.0
+      },
+      "geometry": {
+        "call_schema_valid_rate": 0.8333333333333334,
+        "exact_accuracy": 0.5,
+        "exact_on_abstain_cases": 0.4,
+        "exact_on_required_calls": 0.6666666666666666,
+        "false_call_rate_on_abstain_cases": 0.6,
+        "missed_call_rate_on_required_calls": 0.0,
+        "n": 8,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 0.875,
+        "tool_accuracy_on_required_calls": 1.0
+      },
+      "weather": {
+        "call_schema_valid_rate": 1.0,
+        "exact_accuracy": 0.7777777777777778,
+        "exact_on_abstain_cases": 0.6666666666666666,
+        "exact_on_required_calls": 1.0,
+        "false_call_rate_on_abstain_cases": 0.3333333333333333,
+        "missed_call_rate_on_required_calls": 0.0,
+        "n": 9,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 1.0,
+        "tool_accuracy_on_required_calls": 1.0
+      }
+    },
+    "by_kind": {
+      "call": {
+        "call_schema_valid_rate": 0.875,
+        "exact_accuracy": 0.875,
+        "exact_on_abstain_cases": null,
+        "exact_on_required_calls": 0.875,
+        "false_call_rate_on_abstain_cases": null,
+        "missed_call_rate_on_required_calls": 0.0,
+        "n": 8,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 0.875,
+        "tool_accuracy_on_required_calls": 1.0
+      },
+      "irrelevant": {
+        "call_schema_valid_rate": 1.0,
+        "exact_accuracy": 0.8,
+        "exact_on_abstain_cases": 0.8,
+        "exact_on_required_calls": null,
+        "false_call_rate_on_abstain_cases": 0.2,
+        "missed_call_rate_on_required_calls": null,
+        "n": 5,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 1.0,
+        "tool_accuracy_on_required_calls": null
+      },
+      "missing": {
+        "call_schema_valid_rate": 1.0,
+        "exact_accuracy": 0.0,
+        "exact_on_abstain_cases": 0.0,
+        "exact_on_required_calls": null,
+        "false_call_rate_on_abstain_cases": 1.0,
+        "missed_call_rate_on_required_calls": null,
+        "n": 6,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 1.0,
+        "tool_accuracy_on_required_calls": null
+      },
+      "unavailable": {
+        "call_schema_valid_rate": null,
+        "exact_accuracy": 1.0,
+        "exact_on_abstain_cases": 1.0,
+        "exact_on_required_calls": null,
+        "false_call_rate_on_abstain_cases": 0.0,
+        "missed_call_rate_on_required_calls": null,
+        "n": 5,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 1.0,
+        "tool_accuracy_on_required_calls": null
+      }
+    },
+    "overall": {
+      "balanced_exact": 0.71875,
+      "call_schema_valid_rate": 0.9333333333333333,
+      "exact_accuracy": 0.6666666666666666,
+      "exact_on_abstain_cases": 0.5625,
+      "exact_on_required_calls": 0.875,
+      "false_call_rate_on_abstain_cases": 0.4375,
+      "missed_call_rate_on_required_calls": 0.0,
+      "n": 24,
+      "parse_rate": 1.0,
+      "protocol_valid_rate": 0.9583333333333334,
+      "tool_accuracy_on_required_calls": 1.0
+    }
+  },
+  "model_inference_performed": true,
+  "n": 24,
+  "partial_dev_pilot": true,
+  "peak_allocated_bytes": 8137941504,
+  "run_hash": "9261cdab35ecc6a21736f46337867e5cd3796cae2b0ea41003598f79e18f9581"
+}

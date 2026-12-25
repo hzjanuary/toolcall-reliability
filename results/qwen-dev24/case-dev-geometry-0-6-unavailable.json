@@ -1,0 +1,10 @@
+{
+  "case_hash": "3635bba979eaa584e5cba26a8503def14476a34a779d10c5d930d03b7f228313",
+  "case_id": "dev-geometry-0-6-unavailable",
+  "input_tokens": 158,
+  "latency_seconds": 0.6332841429999689,
+  "output_tokens": 10,
+  "peak_allocated_bytes": 8090895872,
+  "response": "{\"tool\":null,\"arguments\":{}}",
+  "run_hash": "9261cdab35ecc6a21736f46337867e5cd3796cae2b0ea41003598f79e18f9581"
+}
