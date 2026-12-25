@@ -78,3 +78,8 @@ Source/license for our original generated code and pilot is MIT. Cite upstream B
 - `tests/`: regression tests, including malformed JSON, missing arguments, duplicate keys, bool/int conflation, wrong but schema-valid arguments and checkpoint conflicts.
 - `results/pilot.json`: measured offline results; byte-identical replay verified.
 - `notebooks/toolcall_gpu_pilot.ipynb`: capped GPU baseline workflow, not executed here.
+
+## Controlled development cohort v2
+
+See [paired development study](docs/paired-dev-v2.md) for a separate 96-case controlled synthetic development cohort, exact offline source-checking comparison, remaining shortcut confounds, and the proposed matched Qwen prompt experiment. The original v1 pilot, published T4 raw evidence, and benchmark protocol remain unchanged.
+The [v1 synthetic dataset on Hugging Face](https://huggingface.co/datasets/hzjanuary/toolcall-reliability) contains the original train/dev/test splits only; it does not contain this separate v2 development cohort.

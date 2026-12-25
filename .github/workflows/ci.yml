@@ -16,4 +16,6 @@ jobs:
       - run: PYTHONPATH=src python -m unittest discover -s tests -v
       - run: PYTHONPATH=src python -m toolcall.evaluate --out /tmp/pilot.json
       - run: cmp results/pilot.json /tmp/pilot.json
+      - run: PYTHONPATH=src python -m toolcall.paired --out /tmp/paired-dev-v2.json
+      - run: cmp results/paired-dev-v2.json /tmp/paired-dev-v2.json
       - run: python -m compileall -q src tests

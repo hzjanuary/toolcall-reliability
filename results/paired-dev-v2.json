@@ -1,0 +1,223 @@
+{
+  "algorithms": {
+    "lexical_cross_record_fallback": {
+      "all_four_group_exact": 0.0,
+      "metrics": {
+        "by_family": {
+          "calendar": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.75,
+            "exact_on_abstain_cases": 0.75,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": 0.25,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 32,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          },
+          "geometry": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.75,
+            "exact_on_abstain_cases": 0.75,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": 0.25,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 32,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          },
+          "weather": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.75,
+            "exact_on_abstain_cases": 0.75,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": 0.25,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 32,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          }
+        },
+        "by_kind": {
+          "call": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.75,
+            "exact_on_abstain_cases": null,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": null,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          },
+          "irrelevant": {
+            "call_schema_valid_rate": null,
+            "exact_accuracy": 1.0,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": null,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": null,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": null
+          },
+          "missing": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.25,
+            "exact_on_abstain_cases": 0.25,
+            "exact_on_required_calls": null,
+            "false_call_rate_on_abstain_cases": 0.75,
+            "missed_call_rate_on_required_calls": null,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": null
+          },
+          "unavailable": {
+            "call_schema_valid_rate": null,
+            "exact_accuracy": 1.0,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": null,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": null,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": null
+          }
+        },
+        "overall": {
+          "balanced_exact": 0.75,
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.75,
+          "exact_on_abstain_cases": 0.75,
+          "exact_on_required_calls": 0.75,
+          "false_call_rate_on_abstain_cases": 0.25,
+          "missed_call_rate_on_required_calls": 0.25,
+          "n": 96,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.75
+        }
+      }
+    },
+    "lexical_source_checked": {
+      "all_four_group_exact": 0.75,
+      "metrics": {
+        "by_family": {
+          "calendar": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.9375,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 32,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          },
+          "geometry": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.9375,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 32,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          },
+          "weather": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.9375,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 32,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          }
+        },
+        "by_kind": {
+          "call": {
+            "call_schema_valid_rate": 1.0,
+            "exact_accuracy": 0.75,
+            "exact_on_abstain_cases": null,
+            "exact_on_required_calls": 0.75,
+            "false_call_rate_on_abstain_cases": null,
+            "missed_call_rate_on_required_calls": 0.25,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": 0.75
+          },
+          "irrelevant": {
+            "call_schema_valid_rate": null,
+            "exact_accuracy": 1.0,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": null,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": null,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": null
+          },
+          "missing": {
+            "call_schema_valid_rate": null,
+            "exact_accuracy": 1.0,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": null,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": null,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": null
+          },
+          "unavailable": {
+            "call_schema_valid_rate": null,
+            "exact_accuracy": 1.0,
+            "exact_on_abstain_cases": 1.0,
+            "exact_on_required_calls": null,
+            "false_call_rate_on_abstain_cases": 0.0,
+            "missed_call_rate_on_required_calls": null,
+            "n": 24,
+            "parse_rate": 1.0,
+            "protocol_valid_rate": 1.0,
+            "tool_accuracy_on_required_calls": null
+          }
+        },
+        "overall": {
+          "balanced_exact": 0.875,
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.9375,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.75,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 0.25,
+          "n": 96,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.75
+        }
+      }
+    }
+  },
+  "candidate_count": 3,
+  "cohort": "paired-synthetic-dev-v2",
+  "data_scope": "synthetic development only; no model inference; no external tool execution",
+  "dataset_sha256": "528fb3946f627857dac95790d9919bf107aa7f7a5872f4ffca5bc5485591f0a6",
+  "groups": 24,
+  "n": 96,
+  "seed": 2026122502
+}
