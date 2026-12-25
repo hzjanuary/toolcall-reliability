@@ -1,0 +1,3 @@
+# Colab provides its CUDA-matched torch. Record the exact runtime in the manifest.
+transformers==4.57.3
+accelerate==1.11.0

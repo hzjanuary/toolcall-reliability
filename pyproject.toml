@@ -1,0 +1,11 @@
+[project]
+name = "toolcall-reliability"
+version = "0.1.0"
+description = "Synthetic held-out tool-family pilot for reliable local LLM tool calls"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["src"]

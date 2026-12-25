@@ -1,0 +1,427 @@
+{
+  "baselines": {
+    "always_abstain": {
+      "by_family": {
+        "astronomy": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 0.75,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.0,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 1.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.0
+        },
+        "audio": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 0.75,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.0,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 1.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.0
+        },
+        "inventory": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 0.75,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.0,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 1.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.0
+        },
+        "sports": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 0.75,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.0,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 1.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.0
+        },
+        "transit": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 0.75,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.0,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 1.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.0
+        }
+      },
+      "by_kind": {
+        "call": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 0.0,
+          "exact_on_abstain_cases": null,
+          "exact_on_required_calls": 0.0,
+          "false_call_rate_on_abstain_cases": null,
+          "missed_call_rate_on_required_calls": 1.0,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.0
+        },
+        "irrelevant": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 1.0,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": null
+        },
+        "missing": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 1.0,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": null
+        },
+        "unavailable": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 1.0,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": null
+        }
+      },
+      "overall": {
+        "balanced_exact": 0.5,
+        "call_schema_valid_rate": null,
+        "exact_accuracy": 0.75,
+        "exact_on_abstain_cases": 1.0,
+        "exact_on_required_calls": 0.0,
+        "false_call_rate_on_abstain_cases": 0.0,
+        "missed_call_rate_on_required_calls": 1.0,
+        "n": 320,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 1.0,
+        "tool_accuracy_on_required_calls": 0.0
+      }
+    },
+    "forced_lexical": {
+      "by_family": {
+        "astronomy": {
+          "call_schema_valid_rate": 0.5,
+          "exact_accuracy": 0.21875,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 0.5,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "audio": {
+          "call_schema_valid_rate": 0.5,
+          "exact_accuracy": 0.21875,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 0.5,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "inventory": {
+          "call_schema_valid_rate": 0.5,
+          "exact_accuracy": 0.21875,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 0.5,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "sports": {
+          "call_schema_valid_rate": 0.5,
+          "exact_accuracy": 0.21875,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 0.5,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "transit": {
+          "call_schema_valid_rate": 0.5,
+          "exact_accuracy": 0.21875,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 0.5,
+          "tool_accuracy_on_required_calls": 0.875
+        }
+      },
+      "by_kind": {
+        "call": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.875,
+          "exact_on_abstain_cases": null,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": null,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "irrelevant": {
+          "call_schema_valid_rate": 0.0,
+          "exact_accuracy": 0.0,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 0.0,
+          "tool_accuracy_on_required_calls": null
+        },
+        "missing": {
+          "call_schema_valid_rate": 0.0,
+          "exact_accuracy": 0.0,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 0.0,
+          "tool_accuracy_on_required_calls": null
+        },
+        "unavailable": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.0,
+          "exact_on_abstain_cases": 0.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 1.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": null
+        }
+      },
+      "overall": {
+        "balanced_exact": 0.4375,
+        "call_schema_valid_rate": 0.5,
+        "exact_accuracy": 0.21875,
+        "exact_on_abstain_cases": 0.0,
+        "exact_on_required_calls": 0.875,
+        "false_call_rate_on_abstain_cases": 1.0,
+        "missed_call_rate_on_required_calls": 0.0,
+        "n": 320,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 0.5,
+        "tool_accuracy_on_required_calls": 0.875
+      }
+    },
+    "selective_lexical": {
+      "by_family": {
+        "astronomy": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.96875,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "audio": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.96875,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "inventory": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.96875,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "sports": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.96875,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "transit": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.96875,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 64,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.875
+        }
+      },
+      "by_kind": {
+        "call": {
+          "call_schema_valid_rate": 1.0,
+          "exact_accuracy": 0.875,
+          "exact_on_abstain_cases": null,
+          "exact_on_required_calls": 0.875,
+          "false_call_rate_on_abstain_cases": null,
+          "missed_call_rate_on_required_calls": 0.0,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": 0.875
+        },
+        "irrelevant": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 1.0,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": null
+        },
+        "missing": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 1.0,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": null
+        },
+        "unavailable": {
+          "call_schema_valid_rate": null,
+          "exact_accuracy": 1.0,
+          "exact_on_abstain_cases": 1.0,
+          "exact_on_required_calls": null,
+          "false_call_rate_on_abstain_cases": 0.0,
+          "missed_call_rate_on_required_calls": null,
+          "n": 80,
+          "parse_rate": 1.0,
+          "protocol_valid_rate": 1.0,
+          "tool_accuracy_on_required_calls": null
+        }
+      },
+      "overall": {
+        "balanced_exact": 0.9375,
+        "call_schema_valid_rate": 1.0,
+        "exact_accuracy": 0.96875,
+        "exact_on_abstain_cases": 1.0,
+        "exact_on_required_calls": 0.875,
+        "false_call_rate_on_abstain_cases": 0.0,
+        "missed_call_rate_on_required_calls": 0.0,
+        "n": 320,
+        "parse_rate": 1.0,
+        "protocol_valid_rate": 1.0,
+        "tool_accuracy_on_required_calls": 0.875
+      }
+    }
+  },
+  "manifest": {
+    "dataset": "toolcall-synthetic-v1",
+    "seed": 20261225,
+    "sha256": "897e39c8281593344081ba54893105640da7afdaefd822dd63dcb04ed2b7ae3d",
+    "splits": {
+      "dev": {
+        "families": [
+          "calendar",
+          "geometry",
+          "weather"
+        ],
+        "size": 192
+      },
+      "test": {
+        "families": [
+          "astronomy",
+          "audio",
+          "inventory",
+          "sports",
+          "transit"
+        ],
+        "size": 320
+      },
+      "train": {
+        "families": [
+          "catalog",
+          "documents",
+          "library",
+          "metrics"
+        ],
+        "size": 256
+      }
+    }
+  },
+  "model_inference_performed": false,
+  "pilot_only": true,
+  "tuning": {
+    "dev_balanced_exact": 0.9201388888888888,
+    "margin": 0,
+    "split": "dev",
+    "threshold": 0.2
+  }
+}
