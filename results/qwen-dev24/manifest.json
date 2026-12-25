@@ -1,0 +1,51 @@
+{
+  "accelerate": "1.11.0",
+  "cuda": "13.0",
+  "generation": "greedy, no tools, JSON text only; no correction or retry",
+  "gpu": "Tesla T4",
+  "gpu_total_bytes": 15637086208,
+  "manifest": {
+    "dataset": "toolcall-synthetic-v1",
+    "seed": 20261225,
+    "sha256": "897e39c8281593344081ba54893105640da7afdaefd822dd63dcb04ed2b7ae3d",
+    "splits": {
+      "dev": {
+        "families": [
+          "calendar",
+          "geometry",
+          "weather"
+        ],
+        "size": 192
+      },
+      "test": {
+        "families": [
+          "astronomy",
+          "audio",
+          "inventory",
+          "sports",
+          "transit"
+        ],
+        "size": 320
+      },
+      "train": {
+        "families": [
+          "catalog",
+          "documents",
+          "library",
+          "metrics"
+        ],
+        "size": 256
+      }
+    }
+  },
+  "max_new_tokens": 160,
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "precision": "fp16",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "seed": 20261225,
+  "selection_sha256": "c6ff6ef30ca4ced9642c5e8f199df47e7c98eb7f9b5765b685c477bf15371fa1",
+  "source_sha256": "447b6dd17c51162c5c1515242fc61ac22d099c82cfb44c4377e841b9df409458",
+  "split": "dev",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3"
+}
