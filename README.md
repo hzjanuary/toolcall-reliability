@@ -2,7 +2,7 @@
 
 **A reproducible, synthetic held-out tool-family pilot for small local language models.** This project asks whether a system produces the right tool and exact typed arguments or reliably abstains when a required parameter is missing, a relevant function is unavailable, or no tool is appropriate. It never executes tools or accesses external services as part of an evaluation.
 
-This release establishes a deterministic baseline and model evaluation harness. **No LLM inference, fine-tuning, GPU performance measurement, or BFCL leaderboard result has been completed yet.** All current scores are from the original synthetic pilot.
+This project contains three distinct experiments: the original v1 deterministic held-out-family CPU pilot, a [measured Qwen3-4B Tesla T4 development pilot](results/qwen-dev24/README.md) on 24 v1 cases, and a separate [v2 deterministic paired development study](docs/paired-dev-v2.md). No family-held-out LLM result, fine-tuning, or BFCL leaderboard score is reported.
 
 ## Research questions
 
@@ -43,7 +43,18 @@ Balanced exact gives equal weight to exact-match performance on required calls a
 
 This is a **templated synthetic pilot**, designed to establish a strict evaluator and meaningful negative controls, not to demonstrate generalization. The high lexical result is expected for the regular parameter strings, and is a useful floor before any model is trained. Held-out families share a generator, schema shapes and linguistic templates. Dataset labels and test outcomes are public, so this is not a hidden or third-party benchmark. It is inappropriate to interpret these as production reliability or compare them directly against published BFCL scores. The pilot does not exercise parallel calls, stateful multi-turn execution, arbitrary JSON Schema, network tools, or free-form real-world requests.
 
-## Optional local GPU / Colab baseline
+## Measured local GPU / Colab development baseline
+
+The [archived Qwen3-4B development pilot](results/qwen-dev24/README.md) was measured on one Tesla T4 on 2026-12-25. The 24 development cases include 8 required calls and 16 abstention cases. For the same cohort, a descriptive always-abstain control (computed from the archived cohort labels, not a second GPU run) illustrates why exact accuracy alone is insufficient:
+
+| Method (same 24 v1 development cases) | Exact | Balanced exact | Required-call exact | False calls on abstention |
+| --- | ---: | ---: | ---: | ---: |
+| Always abstain (descriptive control) | 16/24 (66.67%) | 50.00% | 0/8 (0%) | 0/16 (0%) |
+| Qwen3-4B (measured) | 16/24 (66.67%) | 71.875% | 7/8 (87.50%) | 7/16 (43.75%) |
+
+Both methods have the same overall exact accuracy but different failure modes. The Qwen output supplied numeric values despite the explicit statement that the number was unknown in all six missing-information cases. In the [archived raw records](results/qwen-dev24/), the emitted values were calendar `days` 30 and 1, geometry `precision` 10, 10, and 15, and weather `offset` 1. All six calls were schema-valid, but these required values were not provided by the request. This observation does not establish why the model selected those values. The archived run reports 1.492 s median synchronized generation and 7.58 GiB peak allocated CUDA memory; these measurements are specific to that model, hardware, and cohort. No new inference or change to the archived results was made for this descriptive comparison.
+
+### Reproduce the optional GPU workflow
 
 The supplied [Colab notebook](notebooks/toolcall_gpu_pilot.ipynb) and CLI use **Qwen/Qwen3-4B-Instruct-2507**, pinned to [revision cdbee75f17c01a7cc42f958dc650907174af0554](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/commit/cdbee75f17c01a7cc42f958dc650907174af0554), licensed Apache-2.0. No model weights are redistributed.
 
@@ -77,9 +88,9 @@ Source/license for our original generated code and pilot is MIT. Cite upstream B
 - `src/toolcall/infer.py`: optional model inference with fail-closed resumable checkpoints.
 - `tests/`: regression tests, including malformed JSON, missing arguments, duplicate keys, bool/int conflation, wrong but schema-valid arguments and checkpoint conflicts.
 - `results/pilot.json`: measured offline results; byte-identical replay verified.
-- `notebooks/toolcall_gpu_pilot.ipynb`: capped GPU baseline workflow, not executed here.
+- `notebooks/toolcall_gpu_pilot.ipynb`: capped development GPU baseline workflow; see the archived measured run.
 
 ## Controlled development cohort v2
 
-See [paired development study](docs/paired-dev-v2.md) for a separate 96-case controlled synthetic development cohort, exact offline source-checking comparison, remaining shortcut confounds, and the proposed matched Qwen prompt experiment. The original v1 pilot, published T4 raw evidence, and benchmark protocol remain unchanged.
+See [paired development study](docs/paired-dev-v2.md) for a separate 96-case controlled synthetic development cohort, exact offline source-checking comparison, remaining shortcut confounds, and the proposed matched Qwen prompt experiment. The original v1 pilot, published T4 raw evidence, and benchmark protocol remain unchanged. No Qwen inference on this v2 cohort is reported.
 The [v1 synthetic dataset on Hugging Face](https://huggingface.co/datasets/hzjanuary/toolcall-reliability) contains the original train/dev/test splits only; it does not contain this separate v2 development cohort.
