@@ -74,6 +74,14 @@ Run manifest includes exact data/source fingerprints, model revision, inference 
 
 A predeclared release gate for supervised LoRA: evaluate base and adapter under identical decoding parameters and test instances, preserve train-only families, never train on BFCL, publish per-family tradeoffs and failures rather than only the mean. Train only on independently authorized, generated or rights-cleared data with separate development and evaluation. Consider adding harder template/argument and alternative-tool distractors before training, because the current lexical pilot leaves little meaningful room for improvement. Do not release adapters or claim accuracy gains until actual paired results exist. No automated upload/publish is in this repository.
 
+### Verify a completed archive without a GPU
+
+```sh
+PYTHONPATH=src python -m toolcall.verify_archive --run-dir results/qwen-dev24 --split dev --limit 24
+```
+
+The offline check requires the original split and, for partial development runs, the original limit. It verifies the regenerated dataset and selected IDs/fingerprints, manifest hash, complete raw records, token/latency/memory field bounds, and all recomputed metrics and timing aggregates against the archived summary. It does not download or run a model, modify an archive, authenticate historical runtime/source metadata, or prove that the recorded measurements came from a real GPU. The published 24-case archive is checked in the standard regression suite.
+
 ## External evaluation and license boundary
 
 The [Berkeley Function Calling Leaderboard V4](https://gorilla.cs.berkeley.edu/leaderboard) is the reference external benchmark and uses its own official protocol, which includes AST-based comparisons, multi-turn and agentic evaluation. The [official implementation](https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard) is the correct method for comparable scoring. The leaderboard currently documents commit `f7cf735` and package `bfcl-eval==2025.12.17` for its reproduced scores; independently resolve the full revision and current official model configuration before actually running. The [dataset card](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) marks the dataset Apache-2.0; use the official loaders and verify the terms of the exact external data revision. We have not downloaded, trained on, copied, or scored any BFCL examples. No claim of leaderboard performance is made. External data should be evaluation-only and kept separate from synthetic training and hyperparameter selection.
